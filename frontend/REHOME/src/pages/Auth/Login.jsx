@@ -1,5 +1,6 @@
 import React, { useState } from 'react'
 import { Container, Row, Col, Form, Button, Card } from 'react-bootstrap'
+import { Link } from 'react-router-dom'
 
 export default function Login() {
   const [form, setForm] = useState({ username: '', password: '' })
@@ -30,9 +31,13 @@ export default function Login() {
                 </Form.Group>
 
                 <div className="d-grid">
-                  <Button variant="primary" type="submit">Sign In</Button>
+                  <Button variant="primary" type="submit">Login</Button>
                 </div>
               </Form>
+
+              <div className="mt-3 text-center">
+                <small>New here? <Link to="/signup">Create an account</Link></small>
+              </div>
             </Card.Body>
           </Card>
         </Col>

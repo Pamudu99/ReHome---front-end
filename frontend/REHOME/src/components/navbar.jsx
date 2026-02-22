@@ -5,10 +5,10 @@ import logo from '/assets/logo.png'
 
 export default function AppNavbar() {
 	return (
-		<Navbar bg="light" expand="lg" className="shadow-sm">
+		<Navbar bg="light" expand="lg" className="shadow-sm py-1">
 			<Container>
-				<Navbar.Brand as={Link} to="/">
-					<img src={logo} alt="ReHome" height={40} />
+				<Navbar.Brand as={Link} to="/" className="py-0">
+					<img src={logo} alt="ReHome" height={80} className="d-inline-block align-top" style={{objectFit: 'contain'}} />
 				</Navbar.Brand>
 				<Navbar.Toggle aria-controls="basic-navbar-nav" />
 				<Navbar.Collapse id="basic-navbar-nav">
