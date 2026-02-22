@@ -1,0 +1,58 @@
+Project Overview
+The core mission of ReHome is to promote "sustainable consumerism" and waste minimization. It provides a platform for people to sell items like furniture, glassware, and books rather than discarding them. This helps sellers earn extra income while offering buyers quality products at prices lower than retail outlets.
++2
+
+Key Features
+The application distinguishes itself from traditional marketplaces through several advanced technical features:
+
+
+AI Condition Assessment: An Artificial Intelligence model will analyze uploaded photos and videos to automatically identify if a product is in good condition or damaged.
++4
+
+
+Real-Time Auction System: A bidding functionality allows sellers to set price ranges, creating a competitive and fair pricing environment.
++2
+
+
+Location Sharing: A tool to help users find nearby buyers or sellers for quicker and more secure transactions.
+
+
+In-App Communication: A secure, real-time chat tool for direct negotiation and transaction coordination.
++1
+
+
+Trust & Accountability: A review and rating system to help build a reliable community.
+
+Technical Implementation
+The project will be built using a modern full-stack approach:
+
+
+Frontend: Developed using React for a responsive user interface.
+
+
+Backend: Powered by Express.js and Node.js.
+
+
+Database: MongoDB will be used to store user data and application information.
+
+
+AI/ML: Python will be used for training the condition-detection model.
+
+
+Security: The system will implement data encryption, secure authentication, and privacy management for location data.
++1
+
+Project Risks & Mitigation
+The student has identified several technical challenges and risks:
+
+
+Data Integrity: To prevent information loss during system crashes, the project will use regular backups and reliable cloud hosting.
+
+
+AI Accuracy: There is a risk of the AI misclassifying item conditions; this will be mitigated by improving the quality of the dataset and frequent re-training.
+
+
+Security: To prevent hacking, the developer plans to use powerful authentication and regular security testing.
+
+
+Latency: There is a potential for delays in video analysis, which will be addressed by optimizing the AI model.
